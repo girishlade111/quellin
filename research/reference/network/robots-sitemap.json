@@ -1,0 +1,10 @@
+{
+  "/robots.txt": {
+    "status": 200,
+    "body": "User-agent: *\nAllow: /\n\nSitemap: https://quellin.framer.website/sitemap.xml"
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url><loc>https://quellin.framer.website/</loc></url>\n<url><loc>https://quellin.framer.website/about</loc></url>\n<url><loc>https://quellin.framer.website/work</loc></url>\n<url><loc>https://quellin.framer.website/contact</loc></url>\n<url><loc>https://quellin.framer.website/work/fieldnote</loc></url>\n<url><loc>https://quellin.framer.website/work/dark-room</loc></url>\n<url><loc>https://quellin.framer.website/work/pixel-garden</loc></url>\n<url><loc>https://quellin.framer.website/work/citrus-club</loc></url>\n<url><loc>https://quellin.framer.website/work/honey-house</loc></url>\n<url><loc>https://quellin.framer.website/work/nocturne</loc></url>\n<url><loc>https://quellin.framer.website/work/plainspoken</loc></url>\n<url><loc>https://quellin.framer.website/work/ridge-cycling-club</loc></url>\n<url><loc>https://quellin.framer.website/work/press-paper</loc></url>\n<url><loc>https://quellin.framer.website/work/lumen</loc></url>\n<url><loc>https://quellin.framer.website/work/sol-kitchen</loc></url>\n<url><loc>https://quellin.framer.website/work/moss</loc></url>\n<url><loc>https://quellin.framer.website/work/wavelength</loc></url>\n</urlset>"
+  }
+}
