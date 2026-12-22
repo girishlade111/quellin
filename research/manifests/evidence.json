@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-22T13:20:00Z",
+  "source": "https://quellin.framer.website/",
+  "entries": [
+    {
+      "id": "color-canvas",
+      "category": "color",
+      "value": "#F4F2EE (rgb(244, 242, 238))",
+      "status": "BROWSER_MEASURED",
+      "evidence": "Computed body background-color on /about and /contact at 1440x900"
+    },
+    {
+      "id": "color-espresso",
+      "category": "color",
+      "value": "#261917 (rgb(38, 25, 23))",
+      "status": "BROWSER_MEASURED",
+      "evidence": "Computed wordmark and input text color"
+    },
+    {
+      "id": "color-text-muted",
+      "category": "color",
+      "value": "#946862 (rgb(148, 104, 98))",
+      "status": "BROWSER_MEASURED",
+      "evidence": "Computed Contact H3, email, LinkedIn, and About intro text color"
+    },
+    {
+      "id": "color-text-secondary",
+      "category": "color",
+      "value": "#BF9A91 (rgb(191, 154, 145))",
+      "status": "BROWSER_MEASURED",
+      "evidence": "Computed eyebrow label color on /contact and /about"
+    },
+    {
+      "id": "font-sans",
+      "category": "typography",
+      "value": "Switzer (weights 500, 600)",
+      "status": "BROWSER_MEASURED",
+      "evidence": "document.fonts loaded entries"
+    },
+    {
+      "id": "font-mono",
+      "category": "typography",
+      "value": "Roboto Mono (weights 500, 700)",
+      "status": "BROWSER_MEASURED",
+      "evidence": "document.fonts loaded entries"
+    },
+    {
+      "id": "contact-service-options",
+      "category": "form",
+      "value": ["Brand Identity", "Packaging", "Logo Design", "Web Design"],
+      "status": "BROWSER_MEASURED",
+      "evidence": "Live <select name='Service'> options extracted on /contact"
+    },
+    {
+      "id": "about-process-phases",
+      "category": "content",
+      "value": ["Discovery", "Direction", "System", "Delivery"],
+      "status": "BROWSER_MEASURED",
+      "evidence": "Live /about DOM innerText"
+    },
+    {
+      "id": "routes-total",
+      "category": "routes",
+      "value": "17 routes (4 core + 13 project detail routes under /work/:slug)",
+      "status": "BROWSER_MEASURED",
+      "evidence": "Live Playwright crawl returned HTTP 200 for all 17 routes"
+    },
+    {
+      "id": "assets-unique",
+      "category": "assets",
+      "value": "14 unique high-resolution JPEG/WebP images (up to 2400x2400)",
+      "status": "VERIFIED",
+      "evidence": "research/manifests/assets.json SHA-256 validated"
+    },
+    {
+      "id": "orbit-motion",
+      "category": "animation",
+      "value": "Time-based continuous circular orbit (0.085 rad/s), pauses on hover/menu, honors prefers-reduced-motion",
+      "status": "ESTIMATED",
+      "evidence": "Two supplied homepage screenshots confirm different angular phases; exact velocity reconstructed smoothly"
+    },
+    {
+      "id": "contact-backend",
+      "category": "backend",
+      "value": "Development mock adapter when VITE_CONTACT_ENDPOINT is unset",
+      "status": "REPLACEMENT",
+      "evidence": "No test inquiries submitted to live studio backend"
+    }
+  ]
+}

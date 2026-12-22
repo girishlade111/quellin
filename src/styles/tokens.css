@@ -1,0 +1,61 @@
+/* Quellin Design Tokens — BROWSER_MEASURED from https://quellin.framer.website/ */
+:root {
+  /* Core Palette (measured computed RGB values) */
+  --color-canvas: #F4F2EE;          /* rgb(244, 242, 238) */
+  --color-espresso: #261917;        /* rgb(38, 25, 23) */
+  --color-espresso-hover: #362421;
+  --color-text-muted: #946862;      /* rgb(148, 104, 98) */
+  --color-text-secondary: #BF9A91;  /* rgb(191, 154, 145) */
+  --color-text-light: #F4F2EE;      /* rgb(244, 242, 238) */
+  --color-text-light-dim: rgba(244, 242, 238, 0.55);
+  --color-form-surface: #E3D7D3;    /* measured warm dusty-pink panel */
+  --color-input-bg: #F4F2EE;        /* matches canvas on form panel */
+  --color-status-dot: #C49A90;
+  --color-border-subtle: rgba(148, 104, 98, 0.22);
+  --color-border-focus: #261917;
+  --color-error: #9B3124;
+
+  /* Typography */
+  --font-sans: 'Switzer', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale (exact desktop measured sizes) */
+  --text-wordmark: 34px;
+  --text-hero: clamp(56px, 11vw, 160px);
+  --text-contact-h: clamp(38px, 4.45vw, 64px);
+  --text-service: clamp(34px, 4vw, 56px);
+  --text-statement: clamp(28px, 3.6vw, 52px);
+  --text-detail-h: clamp(40px, 5.5vw, 80px);
+  --text-contact-link: clamp(22px, 2.2vw, 32px);
+  --text-nav: 24px;
+  --text-card-title: clamp(20px, 1.8vw, 26px);
+  --text-input: 15px;
+  --text-body: 14px;
+  --text-label: 12px;
+  --text-mono: 11px;
+
+  /* Spacing & Layout */
+  --header-height: 68px;
+  --page-gutter: clamp(16px, 1.6vw, 26px);
+  --stage-radius: 24px;
+  --panel-radius: 22px;
+  --menu-radius: 14px;
+  --card-radius: 14px;
+  --input-radius: 12px;
+  --thumb-radius: 8px;
+  --pill-radius: 999px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-menu: 380ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-cta: 30;
+  --z-header: 40;
+  --z-menu: 60;
+}

@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-22T13:23:54.986Z",
+  "consoleErrors": [],
+  "failedRequests": [],
+  "results": [
+    {
+      "check": "home-category-filter",
+      "pass": true
+    },
+    {
+      "route": "/",
+      "overflow": false,
+      "diffPct": 8.16
+    },
+    {
+      "route": "/work",
+      "overflow": false,
+      "diffPct": 26.59
+    },
+    {
+      "route": "/about",
+      "overflow": false,
+      "diffPct": 43.68
+    },
+    {
+      "check": "contact-form-submit",
+      "pass": true
+    },
+    {
+      "route": "/contact",
+      "overflow": false,
+      "diffPct": 4.6
+    },
+    {
+      "route": "/work/fieldnote",
+      "overflow": false,
+      "diffPct": null
+    },
+    {
+      "route": "/work/wavelength",
+      "overflow": false,
+      "diffPct": null
+    },
+    {
+      "mobileRoute": "/",
+      "overflow": false
+    },
+    {
+      "mobileRoute": "/work",
+      "overflow": false
+    },
+    {
+      "mobileRoute": "/about",
+      "overflow": false
+    },
+    {
+      "mobileRoute": "/contact",
+      "overflow": false
+    }
+  ]
+}

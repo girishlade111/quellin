@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-22T13:20:00Z",
+  "discoveredRoutes": 17,
+  "implementedRoutes": 17,
+  "routes": [
+    { "localPath": "/", "referenceUrl": "https://quellin.framer.website/", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/about", "referenceUrl": "https://quellin.framer.website/about", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work", "referenceUrl": "https://quellin.framer.website/work", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/contact", "referenceUrl": "https://quellin.framer.website/contact", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/fieldnote", "referenceUrl": "https://quellin.framer.website/work/fieldnote", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/dark-room", "referenceUrl": "https://quellin.framer.website/work/dark-room", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/pixel-garden", "referenceUrl": "https://quellin.framer.website/work/pixel-garden", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/citrus-club", "referenceUrl": "https://quellin.framer.website/work/citrus-club", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/honey-house", "referenceUrl": "https://quellin.framer.website/work/honey-house", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/nocturne", "referenceUrl": "https://quellin.framer.website/work/nocturne", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/plainspoken", "referenceUrl": "https://quellin.framer.website/work/plainspoken", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/ridge-cycling-club", "referenceUrl": "https://quellin.framer.website/work/ridge-cycling-club", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/press-paper", "referenceUrl": "https://quellin.framer.website/work/press-paper", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/lumen", "referenceUrl": "https://quellin.framer.website/work/lumen", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/sol-kitchen", "referenceUrl": "https://quellin.framer.website/work/sol-kitchen", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/moss", "referenceUrl": "https://quellin.framer.website/work/moss", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" },
+    { "localPath": "/work/wavelength", "referenceUrl": "https://quellin.framer.website/work/wavelength", "httpStatus": 200, "implementationStatus": "IMPLEMENTED" }
+  ]
+}
